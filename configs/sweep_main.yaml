@@ -1,0 +1,43 @@
+# Main synthetic sweep (Q1-Q2). One time step = 1 hour.
+name: main
+seeds: [0, 19]            # inclusive range: 20 seeds
+id_keys: [wind_speed, eta_range, noise_ratio, n_distractors]
+
+base:                     # fixed world (part A)
+  grid_size: 20           # 20 x 20 latent grid, spacing 0.05
+  n_stations: 12
+  buffer: 0.2             # stations inside [0.2, 0.8]^2
+  min_station_sep: 0.1
+  persistence: 0.95       # spectral radius of M (~20 h memory)
+  ell: 0.05               # kernel width = diffusion per step
+  eta_nu: 1.5
+  eta_var: 1.0
+  wind_angle_deg: 0       # wind along +x; layout varies by seed
+  # swept parameters, base values:
+  wind_speed: 0.05
+  eta_range: 0.1
+  noise_ratio: 0.1        # sigma_eps^2 / Var(X)
+  n_distractors: 0
+
+experiment:
+  L: 512                  # context length for oracles and Chronos-2 (32 patches)
+  stride: 24              # one forecast origin per day
+  n_windows: 200
+  horizons: [1, 6, 12, 24]
+  oracle_mode: running    # one Kalman pass per series; equals windowed filter once gains converge
+
+chronos:
+  model: amazon/chronos-2
+  batch_size: 1024
+
+sweeps:                   # part B
+  - name: regime          # Q2 regime map: wind speed x spatial range
+    grid:
+      wind_speed: [0, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2]
+      eta_range: [0, 0.05, 0.1, 0.2, 0.3]
+  - name: noise
+    grid:
+      noise_ratio: [0.01, 0.1, 0.5, 1.0]
+  - name: distractors     # H2
+    grid:
+      n_distractors: [0, 4, 12, 24]

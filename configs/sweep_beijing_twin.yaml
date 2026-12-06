@@ -1,0 +1,45 @@
+# Synthetic worlds close to Beijing (Q4): very fast effective transport (station lags < 1-2 h),
+# spatial correlation over the whole network, small nugget, ~20 h memory. Also scores the same
+# plug-in AR / VAR estimators used on Beijing, so rho with the proxy G can be compared with rho
+# with the exact G.
+# Units: the station region (0.6 domain units) ~ the 50 km Beijing network, so 1 unit ~ 85 km;
+# wind 0.07/h ~ 6 km/h (recorded mean wind), 0.15 ~ 13 km/h, 0.3 ~ 25 km/h (lead-lag estimates).
+name: beijing_twin
+seeds: [0, 19]
+id_keys: [wind_speed, eta_range, noise_ratio, n_distractors]
+
+base:
+  grid_size: 20
+  n_stations: 12
+  buffer: 0.2
+  min_station_sep: 0.1
+  persistence: 0.95       # Beijing residual temporal range ~21 h
+  ell: 0.05
+  eta_nu: 1.5
+  eta_var: 1.0
+  wind_angle_deg: 0
+  wind_speed: 0.15
+  eta_range: 1.0
+  noise_ratio: 0.05       # Beijing nugget / sill ~0.03-0.12
+  n_distractors: 0
+
+experiment:
+  L: 512
+  stride: 24
+  n_windows: 200
+  horizons: [1, 6, 12, 24]
+  oracle_mode: running
+  proxy:                  # same estimators and training length as the Beijing analysis
+    train_hours: 26304
+    p_joint: 24
+    pmax_ar: 48
+
+chronos:
+  model: amazon/chronos-2
+  batch_size: 1024
+
+sweeps:
+  - name: twin
+    grid:
+      wind_speed: [0.07, 0.15, 0.3]
+      eta_range: [0.5, 1.0]

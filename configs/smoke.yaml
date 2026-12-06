@@ -1,0 +1,39 @@
+# Tiny end-to-end check of the sweep code (CPU, a few minutes).
+name: smoke
+seeds: [0, 1]
+id_keys: [wind_speed, eta_range, noise_ratio, n_distractors]
+
+base:
+  grid_size: 20
+  n_stations: 12
+  buffer: 0.2
+  min_station_sep: 0.1
+  persistence: 0.95
+  ell: 0.05
+  eta_nu: 1.5
+  eta_var: 1.0
+  wind_angle_deg: 0
+  wind_speed: 0.05
+  eta_range: 0.1
+  noise_ratio: 0.1
+  n_distractors: 0
+
+experiment:
+  L: 512
+  stride: 24
+  n_windows: 12
+  horizons: [1, 6, 12, 24]
+  oracle_mode: running
+
+chronos:
+  model: amazon/chronos-2
+  batch_size: 256
+
+sweeps:
+  - name: regime
+    grid:
+      wind_speed: [0, 0.05, 0.2]
+      eta_range: [0.1]
+  - name: distractors
+    grid:
+      n_distractors: [0, 4]

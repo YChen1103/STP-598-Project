@@ -1,0 +1,22 @@
+Beijing, W = 236 origins x 12 stations, horizons [1, 6, 12, 24]; log(1+PM2.5) scale
+method                  MSE h=1    MSE h=6   MSE h=12   MSE h=24    CRPS h=1    CRPS h=6   CRPS h=12   CRPS h=24  cov80 h=1
+persistence              0.1102     0.6605     1.1921     1.7773      0.1650      0.4130      0.5837      0.7388      0.880
+seasonal_mean            1.3109     1.3116     1.3965     1.2598      0.6554      0.6600      0.6872      0.6427      0.746
+ar_own                   0.1081     0.5419     0.9203     1.1419      0.1648      0.3888      0.5344      0.6045      0.876
+var_yw                   0.0878     0.4697     0.8722     1.1920      0.1495      0.3560      0.5202      0.6205      0.867
+kriging_separable        0.1208     0.5165     0.9016     1.1375      0.1807      0.3812      0.5293      0.6038      0.885
+kriging_gneiting         0.1386     0.5020     0.8720     1.1259      0.1966      0.3689      0.5156      0.5998      0.892
+chronos_uni              0.1103     0.6507     1.1474     1.5542      0.1514      0.4043      0.5766      0.6785      0.776
+chronos_grp              0.1043     0.6064     1.0922     1.5436      0.1469      0.3856      0.5573      0.6728      0.768
+chronos_grp_wind         0.1010     0.5847     1.0608     1.5045      0.1443      0.3770      0.5498      0.6686      0.772
+G_proxy = MSE(ar_own) - MSE(var_yw): 0.0203, 0.0721, 0.0482, -0.0501
+rho_real (grouped)      : 0.294, 0.614, 1.147, -0.213
+rho_real (grouped+wind) : 0.458, 0.915, 1.797, -0.993
+time asymmetry index of empirical cross-covariance: 0.077
+separable fit: rmse 0.0401, sigma2=1.135, range_space_km=2280, range_time_h=20.91, nugget=0.02907
+gneiting fit: rmse 0.0310, sigma2=1.041, a=0.0008627, alpha=0.6433, delta=20, beta=1, c_per_km=0.0003328, nugget=0.1232
+wind N: 5773 h, mean wind toward (km/h) [0.9, -7.0], fitted advection (km/h) [16.2, -8.7], median |peak lag| 0.4 h, 66 pairs
+wind S: 5139 h, mean wind toward (km/h) [1.1, 6.1], fitted advection (km/h) [-2.3, 23.5], median |peak lag| 0.6 h, 66 pairs
+wind E: 3356 h, mean wind toward (km/h) [-5.0, -0.3], fitted advection (km/h) [-48.0, 0.5], median |peak lag| 0.3 h, 66 pairs
+wind W: 3563 h, mean wind toward (km/h) [7.8, -2.5], fitted advection (km/h) [20.8, -1.7], median |peak lag| 0.5 h, 66 pairs
+timings (s): classical_s 2, chronos_s 4, total_s 21

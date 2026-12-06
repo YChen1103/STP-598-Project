@@ -1,0 +1,20 @@
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{MSE} & \multicolumn{4}{c}{CRPS} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Method & $h=1$ & 6 & 12 & 24 & $h=1$ & 6 & 12 & 24 \\
+\midrule
+Persistence & 0.110 & 0.660 & 1.192 & 1.777 & 0.165 & 0.413 & 0.584 & 0.739 \\
+Seasonal mean & 1.311 & 1.312 & 1.397 & 1.260 & 0.655 & 0.660 & 0.687 & 0.643 \\
+\addlinespace[2pt]
+AR (own past) & 0.108 & 0.542 & 0.920 & 1.142 & 0.165 & 0.389 & 0.534 & 0.605 \\
+VAR (all sites) & \textbf{0.088} & \textbf{0.470} & 0.872 & 1.192 & 0.149 & \textbf{0.356} & 0.520 & 0.621 \\
+Kriging, separable & 0.121 & 0.516 & 0.902 & 1.137 & 0.181 & 0.381 & 0.529 & 0.604 \\
+Kriging, Gneiting & 0.139 & 0.502 & \textbf{0.872} & \textbf{1.126} & 0.197 & 0.369 & \textbf{0.516} & \textbf{0.600} \\
+\addlinespace[2pt]
+Chronos-2, alone & 0.110 & 0.609 & 1.071 & 1.332 & 0.152 & 0.384 & 0.548 & 0.623 \\
+Chronos-2, grouped & 0.104 & 0.583 & 1.037 & 1.357 & 0.147 & 0.372 & 0.537 & 0.629 \\
+Chronos-2, grouped + wind & 0.101 & 0.552 & 0.975 & 1.422 & \textbf{0.144} & 0.363 & 0.526 & 0.653 \\
+TimesFM 2.5, alone & 0.110 & 0.634 & 1.081 & 1.304 & 0.164 & 0.425 & 0.601 & 0.674 \\
+\bottomrule
+\end{tabular}

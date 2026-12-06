@@ -1,0 +1,26 @@
+[PASS] 0. spectral radius of M equals persistence
+       rho(M) = 0.9500000000, persistence = 0.95; Matern Q min/max eigenvalue ratio = 1.23e-03
+[PASS] 1. R_all <= R_own for every station and horizon (theory)
+       largest relative violation = -1.35e-04
+             base: mean G by h = 0.208, 0.561, 0.286, 0.074
+          no wind: mean G by h = 0.042, 0.090, 0.060, 0.019
+        fast wind: mean G by h = 0.909, 1.110, 0.738, 0.224
+       high noise: mean G by h = 0.314, 0.540, 0.268, 0.069
+       long range: mean G by h = 0.146, 0.897, 0.640, 0.182
+[PASS] 2b. running Kalman pass equals windowed filter (fast path used in sweeps)
+       max relative difference = 2.6e-15; windowed 3.8s vs running 0.3s
+[PASS] 2. empirical MSE matches theoretical MSE (within 10%)
+       W = 1973 windows, L = 256, N = 400 grid cells, n = 12 stations; Kalman gains converged at step 94; build 0.7s, forecast 3.8s
+       h      :       1        6       12       24
+       emp/th all:   1.007    0.973    0.984    0.983
+       emp/th own:   0.988    0.969    0.986    0.982
+       G theory  :   0.226    0.476    0.200    0.048
+       G empir.  :   0.199    0.450    0.205    0.043
+[PASS] 3. no wind + no spatial correlation -> G = 0
+       max |R_own - R_all| / R_own = 1.31e-15 (max off-diagonal |M| = 0.0e+00)
+[PASS] 4. oracles equal brute-force Gaussian conditioning (small model)
+       Kalman: max |forecast diff| = 2.1e-14, |MSE diff| = 1.5e-14; own-past: |forecast diff| = 4.0e-15, |MSE diff| = 1.8e-15
+[INFO] 5. advective lag: downwind station 9, upwind station 0, along-wind distance 0.50, cross-wind 0.05
+       expected lag ~ 10.0 steps, argmax cross-correlation at lag 8 (corr 0.40; lag 0 corr 0.21)
+
+6/6 checks passed in 10s

@@ -1,0 +1,66 @@
+# Cross-learning control on the regime map (readable settings at h = 1, plus three
+# settings with almost no spatial information as a sanity check). Same seeds as sweep_main, so the
+# simulated data are identical to the main sweep. One time step = 1 hour.
+#
+# For every run, two control groups are forecast besides "uni" and "grp":
+#   ctrl        target i + the other 11 station cells from an independent run of the same field
+#   ctrl_shift  one group per window, member j = station j at an origin 5*j days later
+# Both have the same size and dynamics as the real group but no spatial information about the target.
+name: control
+seeds: [0, 19]
+id_keys: [wind_speed, eta_range, noise_ratio, n_distractors]
+
+base:
+  grid_size: 20
+  n_stations: 12
+  buffer: 0.2
+  min_station_sep: 0.1
+  persistence: 0.95
+  ell: 0.05
+  eta_nu: 1.5
+  eta_var: 1.0
+  wind_angle_deg: 0
+  wind_speed: 0.05
+  eta_range: 0.1
+  noise_ratio: 0.1
+  n_distractors: 0
+
+experiment:
+  L: 512
+  stride: 24
+  n_windows: 100          # half of the main sweep, since ctrl costs 12 grouped calls
+  horizons: [1, 6, 12, 24]
+  oracle_mode: running
+  control:
+    modes: [ctrl, ctrl_shift]
+    shift_windows: 5      # 5 origins = 120 h between group members
+
+chronos:
+  model: amazon/chronos-2
+  batch_size: 1024
+
+sweeps:                   # the 23 settings with G/R_own >= 0.05 at h = 1 in the main sweep
+  - name: phi02_03
+    grid:
+      wind_speed: [0, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2]
+      eta_range: [0.2, 0.3]
+  - name: phi01
+    grid:
+      wind_speed: [0.02, 0.05, 0.1, 0.2]
+      eta_range: [0.1]
+  - name: phi005
+    grid:
+      wind_speed: [0.05, 0.1, 0.2]
+      eta_range: [0.05]
+  - name: phi0
+    grid:
+      wind_speed: [0.1, 0.2]
+      eta_range: [0]
+  - name: sanity          # almost no spatial information: rho_spatial should be near 0
+    grid:
+      wind_speed: [0]
+      eta_range: [0, 0.1]
+  - name: sanity_slow
+    grid:
+      wind_speed: [0.01]
+      eta_range: [0.1]

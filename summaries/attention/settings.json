@@ -1,0 +1,720 @@
+{
+ "settings": {
+  "v0_phi0_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0,
+    "eta_range": 0,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0_phi0.05_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0,
+    "eta_range": 0.05,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0_phi0.1_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0,
+    "eta_range": 0.1,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0_phi0.2_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0,
+    "eta_range": 0.2,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0_phi0.3_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0,
+    "eta_range": 0.3,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.005_phi0_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.005,
+    "eta_range": 0,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.005_phi0.05_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.005,
+    "eta_range": 0.05,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.005_phi0.1_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.005,
+    "eta_range": 0.1,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.005_phi0.2_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.005,
+    "eta_range": 0.2,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.005_phi0.3_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.005,
+    "eta_range": 0.3,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.01_phi0_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.01,
+    "eta_range": 0,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.01_phi0.05_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.01,
+    "eta_range": 0.05,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.01_phi0.1_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.01,
+    "eta_range": 0.1,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.01_phi0.2_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.01,
+    "eta_range": 0.2,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.01_phi0.3_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.01,
+    "eta_range": 0.3,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.02_phi0_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.02,
+    "eta_range": 0,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.02_phi0.05_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.02,
+    "eta_range": 0.05,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.02_phi0.1_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.02,
+    "eta_range": 0.1,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.02_phi0.2_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.02,
+    "eta_range": 0.2,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.02_phi0.3_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.02,
+    "eta_range": 0.3,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.05_phi0_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.05,
+    "eta_range": 0,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.05_phi0.05_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.05,
+    "eta_range": 0.05,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.05_phi0.1_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.05,
+    "eta_range": 0.1,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime",
+    "noise",
+    "distractors"
+   ]
+  },
+  "v0.05_phi0.2_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.05,
+    "eta_range": 0.2,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.05_phi0.3_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.05,
+    "eta_range": 0.3,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.1_phi0_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.1,
+    "eta_range": 0,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.1_phi0.05_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.1,
+    "eta_range": 0.05,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.1_phi0.1_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.1,
+    "eta_range": 0.1,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.1_phi0.2_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.1,
+    "eta_range": 0.2,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.1_phi0.3_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.1,
+    "eta_range": 0.3,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.2_phi0_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.2,
+    "eta_range": 0,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.2_phi0.05_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.2,
+    "eta_range": 0.05,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.2_phi0.1_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.2,
+    "eta_range": 0.1,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.2_phi0.2_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.2,
+    "eta_range": 0.2,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  },
+  "v0.2_phi0.3_nsr0.1_k0": {
+   "params": {
+    "grid_size": 20,
+    "n_stations": 12,
+    "buffer": 0.2,
+    "min_station_sep": 0.1,
+    "persistence": 0.95,
+    "ell": 0.05,
+    "eta_nu": 1.5,
+    "eta_var": 1.0,
+    "wind_angle_deg": 0,
+    "wind_speed": 0.2,
+    "eta_range": 0.3,
+    "noise_ratio": 0.1,
+    "n_distractors": 0
+   },
+   "sweeps": [
+    "regime"
+   ]
+  }
+ },
+ "args": {
+  "config": "configs/sweep_main.yaml",
+  "sweep": "regime",
+  "out": "results/q3",
+  "model": "amazon/chronos-2",
+  "device": "cuda",
+  "seeds": "0-2",
+  "n_windows": 50,
+  "p_opt": 48,
+  "shard": 0,
+  "num_shards": 4,
+  "no_chronos": false,
+  "aggregate": false
+ }
+}
